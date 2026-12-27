@@ -7,361 +7,361 @@
       "key": "独播库",
       "name": "独播库.py",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/独播库.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/独播库.py"
     },
     {
       "key": "采集合集",
       "name": "采集合集.py",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/采集合集.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/采集合集.py"
     },
     {
       "key": "聚合平台",
       "name": "聚合平台.py",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/聚合平台.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/聚合平台.py"
     },
     {
       "key": "直播大全",
       "name": "直播大全.py",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/直播大全.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/直播大全.py"
     },
     {
       "key": "果果短剧",
       "name": "果果短剧.py",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/果果短剧.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/果果短剧.py"
     },
     {
       "key": "多聚短剧",
       "name": "多聚短剧.py",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/多聚短剧.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/多聚短剧.py"
     },
     {
       "key": "喜马拉雅",
       "name": "喜马拉雅.py",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/喜马拉雅.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/喜马拉雅.py"
     },
     {
       "key": "瑟瑟直播",
       "name": "瑟瑟直播.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/瑟瑟直播.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/瑟瑟直播.py"
     },
     {
       "key": "StripChat",
       "name": "StripChat.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/StripChat.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/StripChat.py"
     },
     {
       "key": "Cam4",
       "name": "Cam4直播.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/Cam4直播.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/Cam4直播.py"
     },
     {
       "key": "owoav",
       "name": "owoav.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/owoav.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/owoav.py"
     },
     {
       "key": "javmenu",
       "name": "javmenu.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/javmenu.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/javmenu.py"
     },
     {
       "key": "getav",
       "name": "getav.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/getav.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/getav.py"
     },
     {
       "key": "avtoday",
       "name": "avtoday.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/avtoday.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/avtoday.py"
     },
     {
       "key": "javdb",
       "name": "javdb.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/javdb.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/javdb.py"
     },
     {
       "key": "theporny",
       "name": "theporny.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/theporny.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/theporny.py"
     },
     {
       "key": "Jable",
       "name": "Jable.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/Jable.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/Jable.py"
     },
     {
       "key": "Jable_1",
       "name": "Jable_1.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/Jable_1.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/Jable_1.py"
     },
     {
       "key": "AdultpornaAV",
       "name": "AdultpornaAV.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/AdultpornaAV.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/AdultpornaAV.py"
     },
     {
       "key": "Xvideos",
       "name": "Xvideos.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/Xvideos.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/Xvideos.py"
     },
     {
       "key": "Pornhub",
       "name": "Pornhub.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/Pornhub.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/Pornhub.py"
     },
     {
       "key": "xhamster",
       "name": "xhamster.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/xhamster.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/xhamster.py"
     },
     {
       "key": "fullhd",
       "name": "FullHD.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/FullHD.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/FullHD.py"
     },
     {
       "key": "kiss",
       "name": "kiss.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/kiss.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/kiss.py"
     },
     {
       "key": "pinporn",
       "name": "pinporn.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/pinporn.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/pinporn.py"
     },
     {
       "key": "sst",
       "name": "sst.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/sst.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/sst.py"
     },
     {
       "key": "lissav",
       "name": "lissav.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/lissav.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/lissav.py"
     },
     {
       "key": "avxq",
       "name": "avxq.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/avxq.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/avxq.py"
     },
     {
       "key": "ogfap",
       "name": "ogfap.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/ogfap.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/ogfap.py"
     },
     {
       "key": "今日看料",
       "name": "今日看料.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/今日看料.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/今日看料.py"
     },
     {
       "key": "黑料网",
       "name": "黑料网.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/黑料网.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/黑料网.py"
     },
     {
       "key": "51Hub",
       "name": "51Hub.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/51Hub.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/51Hub.py"
     },
     {
       "key": "57吃瓜",
       "name": "57吃瓜.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/57吃瓜.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/57吃瓜.py"
     },
     {
       "key": "91大赛",
       "name": "91大赛(无封面).py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/91大赛.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/91大赛.py"
     },
     {
       "key": "91吃瓜喽(瑟+瓜)",
       "name": "91吃瓜喽(瑟+瓜).py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/91吃瓜喽(瑟+瓜).py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/91吃瓜喽(瑟+瓜).py"
     },
     {
       "key": "91Porn蝌蚪窝",
       "name": "91Porn蝌蚪窝.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/91Porn蝌蚪窝.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/91Porn蝌蚪窝.py"
     },
     {
       "key": "每日大赛",
       "name": "每日大赛.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/每日大赛.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/每日大赛.py"
     },
     {
       "key": "57短剧",
       "name": "57短剧.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/57短剧.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/57短剧.py"
     },
     {
       "key": "hghub",
       "name": "hghub.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/hghub.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/hghub.py"
     },
     {
       "key": "黄果漫剧",
       "name": "黄果漫剧.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/黄果漫剧.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/黄果漫剧.py"
     },
     {
       "key": "huangguo",
       "name": "huangguo.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/huangguo.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/huangguo.py"
     },
     {
       "key": "绿果鉴_瑟瑟",
       "name": "绿果鉴_瑟瑟.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/绿果鉴_瑟瑟.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/绿果鉴_瑟瑟.py"
     },
     {
       "key": "禁果短剧",
       "name": "禁果短剧.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/禁果短剧.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/禁果短剧.py"
     },
     {
       "key": "AVBeBe",
       "name": "AVBeBe.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/AVBeBe.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/AVBeBe.py"
     },
     {
       "key": "KoreanBJ",
       "name": "KoreanBJ.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/KoreanBJ.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/KoreanBJ.py"
     },
     {
       "key": "推特涩涩",
       "name": "推特涩涩.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/推特涩涩.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/推特涩涩.py"
     },
     {
       "key": "推特涩涩_1",
       "name": "推特涩涩_1.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/推特涩涩_1.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/推特涩涩_1.py"
     },
     {
       "key": "truvaze",
       "name": "truvaze.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/truvaze.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/truvaze.py"
     },
     {
       "key": "Twitter精选",
       "name": "Twitter精选.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/Twitter精选.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/Twitter精选.py"
     },
     {
       "key": "草榴社区",
       "name": "草榴社区(关梯).py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/草榴社区.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/草榴社区.py"
     },
     {
       "key": "茄子精品",
       "name": "茄子精品.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/茄子精品.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/茄子精品.py"
     },
     {
       "key": "18av主站",
       "name": "18av主站.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/18av主站.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/18av主站.py"
     },
     {
       "key": "黄色仓库动态版",
       "name": "黄色仓库动态版.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/黄色仓库动态版.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/黄色仓库动态版.py"
     },
     {
       "key": "麻豆影院",
       "name": "麻豆影院.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/麻豆影院.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/麻豆影院.py"
     },
     {
       "key": "九九归一",
       "name": "九九归一.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/九九归一.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/九九归一.py"
     },
     {
       "key": "真它妈多分类",
       "name": "真它妈多分类.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/真它妈多分类.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/真它妈多分类.py"
     },
     {
       "key": "绯色天际",
       "name": "绯色天际.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/绯色天际.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/绯色天际.py"
     },
     {
       "key": "jjavss",
       "name": "jjavss.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/jjavss.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/jjavss.py"
     },
     {
       "key": "看日片",
       "name": "看日片.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/看日片.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/看日片.py"
     },
     {
       "key": "暗香阁",
       "name": "暗香阁.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/main/py/暗香阁.py"
+      "api": "https://gh-proxy.org/https://github.com/zhyanger/jiedian/blob/master/py/暗香阁.py"
     }
   ],
 "parses": [
