@@ -337,6 +337,10 @@ def start_http_server(port=8080):
     server.serve_forever()
 
 
+def output_json(data):
+    print(json.dumps(data, ensure_ascii=False))
+
+
 if __name__ == "__main__":
     spider = Spider()
 
